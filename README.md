@@ -1,6 +1,9 @@
- <div align="center">
+
+
+&#x20;<div align="center">
 
 <!-- Visitor Badge -->
+
 <img src="https://komarev.com/ghpvc/?username=aratipattnaik&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 &nbsp;
 <img src="https://img.shields.io/github/followers/aratipattnaik?label=Followers&style=for-the-badge&color=0e75b6" alt="Followers" />
@@ -8,15 +11,13 @@
 <br/><br/>
 
 <!-- Typing SVG Animation -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Arati+Pattnaik+%F0%9F%91%8B;Java+Full+Stack+Developer+%F0%9F%92%BB;AI%2FML+Enthusiast+%F0%9F%A4%96;DSA+Enthusiast+%F0%9F%93%9A;Generative+AI+Explorer+%F0%9F%A4%96;Future+Software+Engineer+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 <br/>
 
 <!-- Status Badges -->
-![Open to Collaboration](https://img.shields.io/badge/Open%20to-Collaboration-brightgreen?style=for-the-badge&logo=handshake&logoColor=white)
-![Building in Public](https://img.shields.io/badge/Building-in%20Public-blue?style=for-the-badge&logo=github&logoColor=white)
-![Learning Everyday](https://img.shields.io/badge/Learning-Everyday-orange?style=for-the-badge&logo=bookstack&logoColor=white)
-![Problem Solver](https://img.shields.io/badge/Problem-Solver-red?style=for-the-badge&logo=leetcode&logoColor=white)
+
+
+
 
 </div>
 
@@ -64,17 +65,17 @@ mission    : "Building impactful software through technology and innovation"
 
 <div align="center">
 
-| 🔵 Priority | 📌 Domain | 📈 Status |
-|:-----------:|:----------|:---------:|
-| 🔥 High | Core Java & OOPs | `In Progress` |
-| 🔥 High | Full Stack Development | `Practicing` |
-| 🔥 High | SQL & Database Concepts | `Practicing` |
-| ⚡ Active | Data Structures & Algorithms | `Practicing` |
-| ⚡ Active | REST APIs & Backend Development | `Learning` |
-| 🤖 Active | Machine Learning & Deep Learning | `Exploring` |
-| 🤖 Active | Generative AI & LLM Applications | `Exploring` |
-| 🏗️ Next | RAG Systems & AI Agents | `Exploring` |
-| 🌍 Next | System Design & Open Source | `Upcoming` |
+| 🔵 Priority | 📌 Domain |
+| :---------: | :------------------------------- |
+| 🔥 High | Core Java & OOPs |
+| 🔥 High | Full Stack Development |
+| 🔥 High | SQL & Database Concepts |
+| ⚡ Active | Data Structures & Algorithms |
+| ⚡ Active | REST APIs & Backend Development |
+| 🤖 Active | Machine Learning & Deep Learning |
+| 🤖 Active | Generative AI & LLM Applications |
+| 🏗️ Next | RAG Systems & AI Agents |
+| 🌍 Next | System Design & Open Source |
 
 </div>
 
@@ -86,45 +87,15 @@ mission    : "Building impactful software through technology and innovation"
 
 ### 💬 Programming Languages
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
 ### 🎨 Frontend
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
 ### ⚙️ Backend
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![REST API](https://img.shields.io/badge/REST-APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
 ### 🗄️ Databases
-
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=oracle&logoColor=white)
 
 ### 🧰 Tools & DevOps
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-
 ### 🤖 AI & Emerging Tech
-
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Generative AI](https://img.shields.io/badge/Generative-AI-FF4B4B?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)
 
 </div>
 
@@ -137,23 +108,22 @@ mission    : "Building impactful software through technology and innovation"
 
 <br/>
 
-| # | Topic | Status |
-|---|-------|--------|
-| 01 | Programming Fundamentals | ✅ Practicing |
-| 02 | Conditional Statements | ✅ Practicing |
-| 03 | Loops & Patterns | ✅ Practicing |
-| 04 | Number-Based Programs | ✅ Practicing |
-| 05 | Arrays | 📚 Learning |
-| 06 | Strings | 📚 Learning |
-| 07 | Methods & Functions | 📚 Learning |
-| 08 | Object-Oriented Programming | 📚 In Progress |
-| 09 | Recursion | 🎯 Upcoming |
-| 10 | Linked Lists | 🎯 Upcoming |
-| 11 | Stack & Queue | 🎯 Upcoming |
-| 12 | Trees & Graphs | 🎯 Upcoming |
-| 13 | Dynamic Programming | 🎯 Upcoming |
+| **#** | **Topic** | **Status** | **Confidence** |
+| ----- | ------------------- | ---------- | ---------------- |
+| 01 | Arrays | ✅ Done | `████████░░` 80% |
+| 02 | Strings | ✅ Done | `████████░░` 80% |
+| 03 | Linked Lists | ✅ Done | `███████░░░` 70% |
+| 04 | Stack | ✅ Done | `████████░░` 80% |
+| 05 | Queue | ✅ Done | `███████░░░` 70% |
+| 06 | Recursion | ✅ Done | `███████░░░` 70% |
+| 07 | Trees | ✅ Done | `██████░░░░` 60% |
+| 08 | BST | ✅ Done | `██████░░░░` 60% |
+| 09 | Heap | ✅ Done | `█████░░░░░` 50% |
+| 10 | Graphs | ✅ Done | `█████░░░░░` 50% |
+| 11 | Dynamic Programming | ✅ Done | `████░░░░░░` 40% |
+| 12 | Greedy Algorithms | ✅ Done | `█████░░░░░` 50% |
 
-> 💡 *Solving problems consistently to strengthen logical thinking and programming fundamentals.*
+> 💡 *Continuously strengthening problem-solving skills through DSA practice and implementation.*
 
 </details>
 
@@ -169,9 +139,7 @@ mission    : "Building impactful software through technology and innovation"
 
 > An AI-powered conversational chatbot developed using OpenAI API to generate real-time responses through prompt handling and REST API communication.
 
-<table>
-<tr>
-<td>
+<table> <tr> <td>
 
 **Core Features:**
 
@@ -182,8 +150,7 @@ mission    : "Building impactful software through technology and innovation"
 - 🌐 Web-based chatbot interface
 - ⚙️ Flask backend integration
 
-</td>
-<td>
+</td> <td>
 
 **Tech Stack:**
 
@@ -195,11 +162,7 @@ API       → REST API
 Domain    → Generative AI
 ```
 
-</td>
-</tr>
-</table>
-
-![](https://img.shields.io/badge/Status-Developed-blue?style=flat-square) ![](https://img.shields.io/badge/Type-AI%20Application-blueviolet?style=flat-square) ![](https://img.shields.io/badge/AI-OpenAI-green?style=flat-square)
+</td> </tr> </table>
 
 ---
 
@@ -211,9 +174,7 @@ Domain    → Generative AI
 
 > A real-time video conferencing application featuring secure authentication, chat, screen sharing and WebRTC-based communication.
 
-<table>
-<tr>
-<td>
+<table> <tr> <td>
 
 **Core Features:**
 
@@ -225,8 +186,7 @@ Domain    → Generative AI
 - ⚡ Socket.IO integration
 - 🗄️ MongoDB database integration
 
-</td>
-<td>
+</td> <td>
 
 **Tech Stack:**
 
@@ -239,11 +199,7 @@ Database  → MongoDB
 Domain    → Full Stack Development
 ```
 
-</td>
-</tr>
-</table>
-
-![](https://img.shields.io/badge/Type-Full%20Stack-blue?style=flat-square) ![](https://img.shields.io/badge/Technology-WebRTC-orange?style=flat-square) ![](https://img.shields.io/badge/Real--Time-Communication-green?style=flat-square)
+</td> </tr> </table>
 
 ---
 
@@ -255,9 +211,7 @@ Domain    → Full Stack Development
 
 > An AI-based construction monitoring system developed as part of Smart India Hackathon (SIH-1726), using computer vision and deep learning for real-time object detection and site activity analysis.
 
-<table>
-<tr>
-<td>
+<table> <tr> <td>
 
 **Core Features:**
 
@@ -268,8 +222,7 @@ Domain    → Full Stack Development
 - 📊 Construction site activity analysis
 - 🌐 Flask-based application integration
 
-</td>
-<td>
+</td> <td>
 
 **Tech Stack:**
 
@@ -282,11 +235,7 @@ Backend    → Flask
 Domain     → AI / Computer Vision
 ```
 
-</td>
-</tr>
-</table>
-
-![](https://img.shields.io/badge/Project-SIH--1726-blue?style=flat-square) ![](https://img.shields.io/badge/Domain-AI%2FML-blueviolet?style=flat-square) ![](https://img.shields.io/badge/Type-Computer%20Vision-green?style=flat-square)
+</td> </tr> </table>
 
 ---
 
@@ -298,9 +247,7 @@ Domain     → AI / Computer Vision
 
 > A full-stack stock trading platform featuring portfolio management, real-time stock tracking and REST API integration.
 
-<table>
-<tr>
-<td>
+<table> <tr> <td>
 
 **Core Features:**
 
@@ -311,8 +258,7 @@ Domain     → AI / Computer Vision
 - 🌐 Full-stack web application
 - ☁️ AWS integration
 
-</td>
-<td>
+</td> <td>
 
 **Tech Stack:**
 
@@ -328,8 +274,6 @@ Domain    → Full Stack Development
 </td>
 </tr>
 </table>
-
-![](https://img.shields.io/badge/Type-MERN%20Stack-blue?style=flat-square) ![](https://img.shields.io/badge/Domain-FinTech-green?style=flat-square) ![](https://img.shields.io/badge/Cloud-AWS-orange?style=flat-square)
 
 ---
 
@@ -379,11 +323,13 @@ Domain    → Full Stack Development
 <br/><br/>
 
 <!-- GitHub Trophies -->
+
 <img src="https://github-trophies.vercel.app/?username=aratipattnaik&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
 
 <br/><br/>
 
 <!-- Activity Graph -->
+
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=aratipattnaik&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
 
 </div>
@@ -409,7 +355,7 @@ Domain    → Full Stack Development
 <div align="center">
 
 | 🏆 | Achievement | Details |
-|:---:|:---|:---|
+| :-: | :----------------------------------- | :-------------------------- |
 | 🥇 | **Salesforce Agentblazer Innovator** | 88 Badges · 27,172 Points |
 | ☁️ | **Google Cloud Skills Boost** | Gold League Member |
 | 💻 | **HackerRank** | Gold Badge in Python & Java |
@@ -447,12 +393,6 @@ Domain    → Full Stack Development
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-aratipattnaik-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aratipattnaik)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-arati--pattnaik-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/arati-pattnaik)
-
-[![Email](https://img.shields.io/badge/Email-Reach%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aratiipattnaik@gmail.com)
-
 <br/>
 
 📍 Jeypore, Odisha, India
@@ -472,3 +412,4 @@ Domain    → Full Stack Development
 <sub>⚡ Built with passion · Driven by curiosity · Powered by ambition</sub>
 
 </div>
+
