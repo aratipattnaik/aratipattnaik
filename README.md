@@ -1,22 +1,22 @@
  <div align="center">
 
-<!-- Profile Views & Followers -->
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+<!-- Visitor Badge -->
+<img src="https://komarev.com/ghpvc/?username=aratipattnaik&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 &nbsp;
-<img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=Followers&style=for-the-badge&color=0e75b6" alt="Followers" />
+<img src="https://img.shields.io/github/followers/aratipattnaik?label=Followers&style=for-the-badge&color=0e75b6" alt="Followers" />
 
 <br/><br/>
 
-<!-- Animated Typing Header -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+Arati+Pattnaik+%F0%9F%91%8B;Java+Full+Stack+Developer+%F0%9F%92%BB;Computer+Science+Graduate+%F0%9F%8E%93;AI%2FML+Enthusiast+%F0%9F%A4%96;Exploring+Generative+AI+%26+LLMs+%F0%9F%A7%A0;Aspiring+Software+Engineer+%F0%9F%9A%80)](https://git.io/typing-svg)
+<!-- Typing SVG Animation -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Arati+Pattnaik+%F0%9F%91%8B;Java+Full+Stack+Developer+%F0%9F%92%BB;AI%2FML+Enthusiast+%F0%9F%A4%96;DSA+Enthusiast+%F0%9F%93%9A;Generative+AI+Explorer+%F0%9F%A4%96;Future+Software+Engineer+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 <br/>
 
 <!-- Status Badges -->
-![Open to Opportunities](https://img.shields.io/badge/Open%20to-Opportunities-brightgreen?style=for-the-badge&logo=handshake&logoColor=white)
+![Open to Collaboration](https://img.shields.io/badge/Open%20to-Collaboration-brightgreen?style=for-the-badge&logo=handshake&logoColor=white)
+![Building in Public](https://img.shields.io/badge/Building-in%20Public-blue?style=for-the-badge&logo=github&logoColor=white)
 ![Learning Everyday](https://img.shields.io/badge/Learning-Everyday-orange?style=for-the-badge&logo=bookstack&logoColor=white)
-![Building Projects](https://img.shields.io/badge/Building-Projects-blue?style=for-the-badge&logo=github&logoColor=white)
-![Java Developer](https://img.shields.io/badge/Focus-Java%20Development-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Problem Solver](https://img.shields.io/badge/Problem-Solver-red?style=for-the-badge&logo=leetcode&logoColor=white)
 
 </div>
 
@@ -29,32 +29,30 @@
 ```yaml
 name       : Arati Pattnaik
 role       : Java Full Stack Developer | AI/ML Enthusiast
-education  : B.Tech Computer Science Engineering
-university : GIET University
-graduation : 2026
-location   : India 🇮🇳
-focus      : Java · Full Stack Development · Problem Solving
-interests  : AI/ML · Generative AI · LLMs · RAG
-mission    : "Building practical solutions through technology"
+education  : B.Tech Computer Science Engineering (2022 – 2026)
+college    : GIET University
+location   : Jeypore, Odisha 🇮🇳
+focus      : Software Development · AI/ML · Generative AI
+mission    : "Building impactful software through technology and innovation"
 ```
 
 <table>
 <tr>
 <td>
 
-- 🎓 **Computer Science Engineering Graduate** — GIET University (2026).
-- ☕ **Java Developer** — strengthening Core Java, OOPs and programming fundamentals.
-- 💻 **Full Stack Development** — exploring frontend and backend technologies.
-- 🤖 **AI/ML Enthusiast** — worked on machine learning and computer vision projects.
-- 🧠 **Exploring Generative AI** — interested in LLMs, RAG and AI-powered applications.
-- 🗄️ **Database Enthusiast** — learning SQL, queries and database concepts.
-- 🧩 **Problem Solver** — continuously improving logical thinking and coding skills.
-- 🚀 **Career Goal** — grow as a Software Developer and eventually specialize in AI Engineering.
+- 🎓 **B.Tech CSE Graduate** — GIET University (2026)
+- 💻 **Software Development** — interested in Java, Python and full-stack technologies
+- 🤖 **Exploring AI/ML** — LLMs, Generative AI and AI-powered applications
+- 🌐 **Building Full Stack Applications** using React.js, Node.js and Flask
+- 📚 **Practicing DSA** to strengthen logical thinking and problem-solving
+- 🗄️ **Database Development** — MongoDB and SQL
+- 🚀 **Project-oriented developer** — building applications that solve real-world problems
+- 🌏 **Long-term goal** — grow as a Software Engineer and AI/ML Engineer
 
 </td>
 <td align="center">
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="260" alt="Coding animation"/>
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280" alt="coding gif"/>
 
 </td>
 </tr>
@@ -67,16 +65,16 @@ mission    : "Building practical solutions through technology"
 <div align="center">
 
 | 🔵 Priority | 📌 Domain | 📈 Status |
-|:---:|:---|:---:|
-| 🔥 High | Core Java & OOPs | `Learning` |
-| 🔥 High | SQL & Database Management | `Practicing` |
-| 🔥 High | Java Full Stack Development | `Learning` |
+|:-----------:|:----------|:---------:|
+| 🔥 High | Core Java & OOPs | `In Progress` |
+| 🔥 High | Full Stack Development | `Practicing` |
+| 🔥 High | SQL & Database Concepts | `Practicing` |
 | ⚡ Active | Data Structures & Algorithms | `Practicing` |
-| ⚡ Active | HTML, CSS & JavaScript | `Strengthening` |
-| 🤖 Active | AI & Machine Learning | `Exploring` |
-| 🤖 Next | Generative AI & LLMs | `Exploring` |
-| 🧠 Next | RAG & AI Agents | `Learning` |
-| 🏗️ Future | Software Engineering & System Design | `Upcoming` |
+| ⚡ Active | REST APIs & Backend Development | `Learning` |
+| 🤖 Active | Machine Learning & Deep Learning | `Exploring` |
+| 🤖 Active | Generative AI & LLM Applications | `Exploring` |
+| 🏗️ Next | RAG Systems & AI Agents | `Exploring` |
+| 🌍 Next | System Design & Open Source | `Upcoming` |
 
 </div>
 
@@ -91,43 +89,73 @@ mission    : "Building practical solutions through technology"
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 
-### 🎨 Frontend Development
+### 🎨 Frontend
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-### ⚙️ Backend Development
+### ⚙️ Backend
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![REST API](https://img.shields.io/badge/REST-APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ### 🗄️ Databases
 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=oracle&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=oracle&logoColor=white)
 
-### 🤖 AI & Machine Learning
-
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-8A2BE2?style=for-the-badge)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Generative AI](https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-00A98F?style=for-the-badge)
-
-### 🧰 Tools & Platforms
+### 🧰 Tools & DevOps
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+
+### 🤖 AI & Emerging Tech
+
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Generative AI](https://img.shields.io/badge/Generative-AI-FF4B4B?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)
 
 </div>
+
+---
+
+## 📊 DSA Progress Dashboard
+
+<details>
+<summary><b>🔍 Click to expand — DSA Topics Mastery</b></summary>
+
+<br/>
+
+| # | Topic | Status |
+|---|-------|--------|
+| 01 | Programming Fundamentals | ✅ Practicing |
+| 02 | Conditional Statements | ✅ Practicing |
+| 03 | Loops & Patterns | ✅ Practicing |
+| 04 | Number-Based Programs | ✅ Practicing |
+| 05 | Arrays | 📚 Learning |
+| 06 | Strings | 📚 Learning |
+| 07 | Methods & Functions | 📚 Learning |
+| 08 | Object-Oriented Programming | 📚 In Progress |
+| 09 | Recursion | 🎯 Upcoming |
+| 10 | Linked Lists | 🎯 Upcoming |
+| 11 | Stack & Queue | 🎯 Upcoming |
+| 12 | Trees & Graphs | 🎯 Upcoming |
+| 13 | Dynamic Programming | 🎯 Upcoming |
+
+> 💡 *Solving problems consistently to strengthen logical thinking and programming fundamentals.*
+
+</details>
 
 ---
 
@@ -135,192 +163,203 @@ mission    : "Building practical solutions through technology"
 
 <div align="center">
 
-### 🚁 DroneLens — AI-Based Drone Detection System
-
-![AI](https://img.shields.io/badge/Domain-Artificial%20Intelligence-blueviolet?style=flat-square)
-![Computer Vision](https://img.shields.io/badge/Computer-Vision-blue?style=flat-square)
-![SIH](https://img.shields.io/badge/SIH-1726-orange?style=flat-square)
+### 🤖 AI-Powered Chatbot Using OpenAI
 
 </div>
 
-An AI-powered drone detection project developed in the Smart India Hackathon problem-statement context, focused on object detection and computer vision.
+> An AI-powered conversational chatbot developed using OpenAI API to generate real-time responses through prompt handling and REST API communication.
 
-**Technologies:**
+<table>
+<tr>
+<td>
+
+**Core Features:**
+
+- 🤖 AI-generated conversational responses
+- 💬 Real-time chatbot interaction
+- 🧠 Prompt handling and response generation
+- 🔗 REST API communication
+- 🌐 Web-based chatbot interface
+- ⚙️ Flask backend integration
+
+</td>
+<td>
+
+**Tech Stack:**
 
 ```text
-Python · YOLOv8 · OpenCV · Roboflow · Flask
+Frontend  → HTML + CSS + JavaScript
+Backend   → Python + Flask
+AI Layer  → OpenAI API
+API       → REST API
+Domain    → Generative AI
 ```
 
-**Key Areas:**
-- AI-based object detection.
-- Computer vision and image processing.
-- Deep learning-based detection.
-- Model integration with a Flask application.
+</td>
+</tr>
+</table>
+
+![](https://img.shields.io/badge/Status-Developed-blue?style=flat-square) ![](https://img.shields.io/badge/Type-AI%20Application-blueviolet?style=flat-square) ![](https://img.shields.io/badge/AI-OpenAI-green?style=flat-square)
 
 ---
 
 <div align="center">
 
-### 🎥 WebRTC Video Conferencing Application
-
-![MERN](https://img.shields.io/badge/Stack-MERN-green?style=flat-square)
-![WebRTC](https://img.shields.io/badge/Real--Time-WebRTC-blue?style=flat-square)
-![Socket.IO](https://img.shields.io/badge/Communication-Socket.IO-black?style=flat-square)
+### 🎥 Real-Time Video Conferencing Web Application
 
 </div>
 
-A full-stack video conferencing application developed using modern web technologies and real-time communication tools.
+> A real-time video conferencing application featuring secure authentication, chat, screen sharing and WebRTC-based communication.
 
-**Technologies:**
+<table>
+<tr>
+<td>
+
+**Core Features:**
+
+- 🔐 Secure user authentication
+- 🎥 Real-time video conferencing
+- 💬 Real-time chat functionality
+- 🖥️ Screen sharing
+- 🔗 WebRTC-based communication
+- ⚡ Socket.IO integration
+- 🗄️ MongoDB database integration
+
+</td>
+<td>
+
+**Tech Stack:**
 
 ```text
-MongoDB · Express.js · React.js · Node.js
-WebRTC · Socket.IO
+Frontend  → React.js
+Backend   → Node.js + Express.js
+Video     → WebRTC
+Real-time → Socket.IO
+Database  → MongoDB
+Domain    → Full Stack Development
 ```
 
-**Key Areas:**
-- Real-time video communication.
-- WebRTC integration.
-- Socket-based communication.
-- Full-stack application development.
+</td>
+</tr>
+</table>
+
+![](https://img.shields.io/badge/Type-Full%20Stack-blue?style=flat-square) ![](https://img.shields.io/badge/Technology-WebRTC-orange?style=flat-square) ![](https://img.shields.io/badge/Real--Time-Communication-green?style=flat-square)
 
 ---
 
 <div align="center">
 
-### 📈 MERN-Based Stock Trading Application
-
-![MERN](https://img.shields.io/badge/Stack-MERN-green?style=flat-square)
-![Web Development](https://img.shields.io/badge/Domain-Web%20Development-blue?style=flat-square)
+### 🏗️ DroneLens — AI-Based Construction Monitoring System
 
 </div>
 
-A stock trading application developed using the MERN stack, combining frontend, backend and database technologies.
+> An AI-based construction monitoring system developed as part of Smart India Hackathon (SIH-1726), using computer vision and deep learning for real-time object detection and site activity analysis.
 
-**Technologies:**
+<table>
+<tr>
+<td>
+
+**Core Features:**
+
+- 🏗️ Construction site monitoring
+- 🎯 Real-time object detection
+- 🧠 Deep learning-based analysis
+- 🖼️ Computer vision and image processing
+- 📊 Construction site activity analysis
+- 🌐 Flask-based application integration
+
+</td>
+<td>
+
+**Tech Stack:**
 
 ```text
-MongoDB · Express.js · React.js · Node.js
+Language   → Python
+Detection  → YOLOv8
+Vision     → OpenCV
+Dataset    → Roboflow
+Backend    → Flask
+Domain     → AI / Computer Vision
 ```
 
-**Key Areas:**
-- Full-stack development.
-- Frontend and backend integration.
-- Database management.
-- Web application development.
+</td>
+</tr>
+</table>
+
+![](https://img.shields.io/badge/Project-SIH--1726-blue?style=flat-square) ![](https://img.shields.io/badge/Domain-AI%2FML-blueviolet?style=flat-square) ![](https://img.shields.io/badge/Type-Computer%20Vision-green?style=flat-square)
 
 ---
 
 <div align="center">
 
-### 🤖 AI Chatbot Using Flask
-
-![Python](https://img.shields.io/badge/Language-Python-blue?style=flat-square)
-![Flask](https://img.shields.io/badge/Framework-Flask-black?style=flat-square)
-![AI](https://img.shields.io/badge/Domain-AI%2FML-blueviolet?style=flat-square)
+### 📈 Stock Trading Web Application Using MERN Stack
 
 </div>
 
-An AI chatbot project developed using Python and Flask, focused on chatbot functionality and backend development.
+> A full-stack stock trading platform featuring portfolio management, real-time stock tracking and REST API integration.
 
-**Technologies:**
+<table>
+<tr>
+<td>
+
+**Core Features:**
+
+- 📊 Stock trading platform
+- 💼 Portfolio management
+- 📈 Real-time stock tracking
+- 🔗 REST API integration
+- 🌐 Full-stack web application
+- ☁️ AWS integration
+
+</td>
+<td>
+
+**Tech Stack:**
 
 ```text
-Python · Flask · AI/ML Concepts
+Frontend  → React.js
+Backend   → Node.js + Express.js
+Database  → MongoDB
+Cloud     → AWS
+API       → REST APIs
+Domain    → Full Stack Development
 ```
 
-**Key Areas:**
-- Chatbot application development.
-- Backend implementation.
-- Python programming.
-- AI-based application concepts.
+</td>
+</tr>
+</table>
+
+![](https://img.shields.io/badge/Type-MERN%20Stack-blue?style=flat-square) ![](https://img.shields.io/badge/Domain-FinTech-green?style=flat-square) ![](https://img.shields.io/badge/Cloud-AWS-orange?style=flat-square)
 
 ---
 
-## 💼 Internship Experience
-
-### 🤖 YHills — AI/ML Intern
-
-📅 June 2024 – July 2024
-
-📍 Remote, Noida
-
-- Worked on Artificial Intelligence and Machine Learning-oriented projects.
-- Worked on Sentiment Analysis.
-- Worked on CNN-based Image Classification.
-- Gained exposure to practical machine learning applications.
-
-### 💻 GIET University — .NET Intern
-
-📅 June 2025 – July 2025
-
-- Completed an internship focused on .NET development.
-- Gained exposure to application development concepts.
-
----
-
-## 🏆 Certifications & Achievements
-
-<div align="center">
-
-| 🏅 | Certification / Achievement |
-|:---:|:---|
-| 🥇 | Wipro TalentNext Certification |
-| ☁️ | Oracle Cloud Infrastructure – AI Foundations |
-| 🤖 | Salesforce Agentblazer – 88 Badges |
-| 💻 | TCS CodeVita – Rank 5833 |
-
-</div>
-
----
-
-## 📚 Problem Solving & Technical Learning
-
-Currently strengthening my programming fundamentals and logical thinking.
-
-**Areas I'm working on:**
-
-- Core Java and Object-Oriented Programming.
-- Java methods, constructors and inheritance.
-- SQL queries and database concepts.
-- Arrays and strings.
-- Number-based programming problems.
-- Data Structures and Algorithms.
-- Logic building and debugging.
-
-> I believe understanding the logic behind a solution is more important than simply memorizing code.
-
----
-
-## 🗓️ My Learning Journey
+## 🗓️ My Journey — Learning Timeline
 
 ```text
-2022 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-     🎓 Started B.Tech in Computer Science Engineering
-        └─ Computer Science Fundamentals
+2022 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+     🎓 Started B.Tech Computer Science Engineering
+        └─ Computer Science & Programming Fundamentals
 
-2024 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-     🤖 AI/ML Internship at YHills
-        └─ Sentiment Analysis
-        └─ CNN Image Classification
+2023 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+     💻 Technical Learning & Development
+        └─ Programming, Web Development & Computer Science Concepts
+        └─ Participated in Smart India Hackathon 2023
 
-2025 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-     💻 .NET Internship
-        └─ Application Development
-     🚀 Worked on Full Stack and AI/ML Projects
+2024 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+     🤖 AI/ML Internship — YHills
+        └─ Sentiment Analysis & CNN Image Classification
+        └─ GirlScript Summer of Code Contributor
 
-2026 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-     🎓 B.Tech CSE Graduate
-     ☕ Java Full Stack Development
-        └─ Core Java · OOPs · SQL
-        └─ Frontend & Backend Development
-     🤖 Exploring Generative AI & LLMs
+2025 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+     🚀 Technical Projects & Certifications
+        └─ Full Stack Development & AI/ML
+        └─ Wipro TalentNext · Oracle AI Foundations
+        └─ TCS CodeVita Season 13 — Rank 5833
 
-2027 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-     🚀 Continue Growing as a Software Developer
-        └─ Advanced Development
-        └─ DSA & Problem Solving
-        └─ AI Engineering
+2026 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+     🎓 B.Tech CSE Graduate — GIET University
+        └─ Java · SQL · Full Stack Development
+        └─ AI/ML · Generative AI · Problem Solving
 ```
 
 ---
@@ -329,17 +368,23 @@ Currently strengthening my programming fundamentals and logical thinking.
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true" alt="GitHub Statistics"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=aratipattnaik&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aratipattnaik&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=aratipattnaik&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<!-- GitHub Trophies -->
+<img src="https://github-trophies.vercel.app/?username=aratipattnaik&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true" alt="Contribution Activity Graph"/>
+<!-- Activity Graph -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aratipattnaik&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
 
 </div>
 
@@ -350,12 +395,51 @@ Currently strengthening my programming fundamentals and logical thinking.
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake.svg"/>
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aratipattnaik/aratipattnaik/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aratipattnaik/aratipattnaik/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/aratipattnaik/aratipattnaik/output/github-snake.svg" />
 </picture>
 
 </div>
+
+---
+
+## 🏆 Achievements
+
+<div align="center">
+
+| 🏆 | Achievement | Details |
+|:---:|:---|:---|
+| 🥇 | **Salesforce Agentblazer Innovator** | 88 Badges · 27,172 Points |
+| ☁️ | **Google Cloud Skills Boost** | Gold League Member |
+| 💻 | **HackerRank** | Gold Badge in Python & Java |
+| 🌍 | **GirlScript Summer of Code 2024** | Selected Contributor |
+| ⭐ | **AICTE Oasis Infobyte** | Star Performer Award |
+| 🏅 | **TCS CodeVita Season 13** | Global Rank 5833 |
+| 🚀 | **Smart India Hackathon 2023** | Participant |
+
+</div>
+
+---
+
+## 🎓 Certifications
+
+- Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate
+- Joy of Computing Using Python — NPTEL
+- Delta (Full Stack Web Development) — Apna College
+- DotNet Full Stack — Wipro TalentNext
+- Digital Skills: Artificial Intelligence (96%) — Accenture
+
+---
+
+## 💼 Experience
+
+### 🤖 AI/ML Intern — YHills
+
+**June 2024 – July 2024 | Remote, Noida**
+
+- Developed AI/ML projects including Sentiment Analysis and CNN-based Image Classification using Python.
+- Applied machine learning and deep learning techniques to build and evaluate AI-based solutions.
 
 ---
 
@@ -363,21 +447,17 @@ Currently strengthening my programming fundamentals and logical thinking.
 
 <div align="center">
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-Arati%20Pattnaik-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-aratipattnaik-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aratipattnaik)
 
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-arati--pattnaik-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/arati-pattnaik)
 
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+[![Email](https://img.shields.io/badge/Email-Reach%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aratiipattnaik@gmail.com)
 
-<br/><br/>
+<br/>
 
-> 💬 Always interested in learning, collaborating and building meaningful projects.
+📍 Jeypore, Odisha, India
+
+> 💬 *Always open to collaborating on meaningful projects, software development, and AI/ML ideas.*
 
 </div>
 
@@ -385,12 +465,10 @@ Currently strengthening my programming fundamentals and logical thinking.
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=4000&pause=2000&color=00D9FF&center=true&vCenter=true&width=700&lines=Learn.+Build.+Improve.+Repeat.;Turning+ideas+into+practical+solutions.;Every+commit+is+a+step+forward.)](https://git.io/typing-svg)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=4000&pause=2000&color=00D9FF&center=true&vCenter=true&width=700&lines=I+don't+just+learn+technology.;I+build+things+with+it.;Turning+ideas+into+code%2C+one+commit+at+a+time." alt="Footer Typing SVG" />
 
 <br/><br/>
 
-<sub>⚡ Driven by curiosity · Focused on growth · Building one project at a time</sub>
-
-⭐ Thanks for visiting my profile!
+<sub>⚡ Built with passion · Driven by curiosity · Powered by ambition</sub>
 
 </div>
